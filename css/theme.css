@@ -1,0 +1,58 @@
+/* Design tokens and light/dark theme */
+:root {
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --surface-2: #eef1f8;
+  --text: #1a1d26;
+  --text-muted: #5c6478;
+  --border: #d8deeb;
+  --accent: #3d5afe;
+  --accent-hover: #2a46e6;
+  --danger: #e53935;
+  --danger-hover: #c62828;
+  --success: #00897b;
+  --priority-low: #78909c;
+  --priority-medium: #fb8c00;
+  --priority-high: #e53935;
+  --shadow: 0 8px 30px rgba(26, 29, 38, 0.08);
+  --radius: 12px;
+  --radius-sm: 8px;
+  --font: "DM Sans", system-ui, sans-serif;
+  --transition: 0.22s ease;
+}
+
+[data-theme="dark"] {
+  --bg: #12141a;
+  --surface: #1c1f28;
+  --surface-2: #252933;
+  --text: #eceef4;
+  --text-muted: #9aa3b5;
+  --border: #343a4a;
+  --accent: #7c9eff;
+  --accent-hover: #9bb4ff;
+  --danger: #ff6b6b;
+  --danger-hover: #ff5252;
+  --success: #26a69a;
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.theme-icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.theme-icon--sun {
+  display: none;
+}
+
+.theme-icon--moon {
+  display: inline;
+}
+
+[data-theme="dark"] .theme-icon--sun {
+  display: inline;
+}
+
+[data-theme="dark"] .theme-icon--moon {
+  display: none;
+}
